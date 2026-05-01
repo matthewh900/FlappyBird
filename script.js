@@ -23,6 +23,7 @@ setInterval(function(){
     if ((characterTop > 480) || (blockLeft < 20) && (blockLeft > -50) && ((cTop < holeTop) || (cTop > holeTop + 130))){
         alert('Game Over. Score: ' + (counter - 1))
         character.style.top = 100 + 'px'
+        block.style.left = 400 + 'px'
         counter = 0
     }
 }, 10)
